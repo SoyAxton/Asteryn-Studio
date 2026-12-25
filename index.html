@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09070f">
+  <meta name="description" content="ASTERYN | STUDIO — Diseño, desarrollo y soluciones digitales.">
+  <title>ASTERYN | STUDIO — Soluciones digitales</title>
+  <link rel="icon" href="logo-asteryn.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Asteryn Studio, inicio">
+      <img src="logo-asteryn.png" alt="Logo de ASTERYN | STUDIO">
+      <span>ASTERYN <i>|</i> STUDIO</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#proceso">Cómo funciona</a>
+      <a class="nav-cta" href="#pedido">Hacer un pedido <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> ESTUDIO DIGITAL CREATIVO</div>
+        <h1>Ideas que se convierten<br><em>en experiencias.</em></h1>
+        <p class="hero-lead">Diseñamos y desarrollamos soluciones digitales para comunidades, creadores y proyectos que quieren destacar.</p>
+        <div class="hero-actions"><a class="button primary" href="#servicios">Explorar servicios <span>→</span></a><a class="button ghost" href="#proceso">Cómo trabajamos</a></div>
+        <div class="hero-proof"><span class="proof-dot"></span> Diseño cuidado · Desarrollo a medida · Atención personalizada</div>
+      </div>
+      <div class="hero-art">
+        <div class="art-frame"><img src="logo-asteryn.png" alt="Identidad visual de Asteryn Studio"></div>
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="floating-tag tag-top">✦ CREATIVIDAD</div><div class="floating-tag tag-bottom">✧ TECNOLOGÍA</div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Especialidades"><span>DISEÑO DIGITAL</span><b>✦</b><span>DISCORD</span><b>✦</b><span>DESARROLLO WEB</span><b>✦</b><span>IDENTIDAD VISUAL</span><b>✦</b></section>
+
+    <section class="section" id="servicios">
+      <div class="section-heading"><div><div class="eyebrow">LO QUE HACEMOS</div><h2>Servicios <em>digitales</em></h2></div><p>Soluciones pensadas para darle forma a tus ideas y llevar tu proyecto al siguiente nivel.</p></div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-icon">⌘</div><div class="card-kicker">01 / DISCORD</div><h3>Bots personalizados</h3><p>Bots con comandos y funciones adaptadas a las necesidades de tu comunidad.</p><a href="#pedido" data-service="Bots personalizados">Solicitar servicio <span>↗</span></a></article>
+        <article class="service-card"><div class="service-icon">▤</div><div class="card-kicker">02 / COMUNIDAD</div><h3>Sistema de tickets</h3><p>Organizá la atención de tu servidor con un sistema claro y práctico.</p><a href="#pedido" data-service="Sistema de tickets">Solicitar servicio <span>↗</span></a></article>
+        <article class="service-card featured"><div class="featured-label">POPULAR</div><div class="service-icon">◈</div><div class="card-kicker">03 / WEB</div><h3>Páginas web</h3><p>Webs modernas, adaptables y con una identidad visual propia.</p><a href="#pedido" data-service="Páginas web">Solicitar servicio <span>↗</span></a></article>
+        <article class="service-card"><div class="service-icon">✳</div><div class="card-kicker">04 / MARCA</div><h3>Logos e identidad</h3><p>Una imagen visual coherente para que tu proyecto sea reconocible.</p><a href="#pedido" data-service="Logos e identidad">Solicitar servicio <span>↗</span></a></article>
+        <article class="service-card"><div class="service-icon">▧</div><div class="card-kicker">05 / DISEÑO</div><h3>Banners y gráficos</h3><p>Recursos gráficos para redes, comunidades y promociones.</p><a href="#pedido" data-service="Banners y gráficos">Solicitar servicio <span>↗</span></a></article>
+        <article class="service-card"><div class="service-icon">✧</div><div class="card-kicker">06 / CREATIVO</div><h3>Diseño a medida</h3><p>Contanos tu idea y pensamos una propuesta visual para tu proyecto.</p><a href="#pedido" data-service="Diseño a medida">Solicitar servicio <span>↗</span></a></article>
+      </div>
+    </section>
+
+    <section class="process" id="proceso"><div class="section-heading"><div><div class="eyebrow">SENCILLO Y DIRECTO</div><h2>De la idea al <em>resultado</em></h2></div><p>Un proceso claro para que sepas qué esperar en cada etapa.</p></div>
+      <div class="steps"><div class="step"><span>01</span><h3>Nos contás</h3><p>Elegís el servicio y describís lo que necesitás.</p></div><div class="step"><span>02</span><h3>Coordinamos</h3><p>Hablamos por Discord para definir detalles, alcance y precio.</p></div><div class="step"><span>03</span><h3>Lo creamos</h3><p>Trabajamos en tu pedido y coordinamos la entrega.</p></div></div>
+    </section>
+
+    <section class="order-section" id="pedido"><div class="order-panel"><div><div class="eyebrow">EMPECEMOS ALGO NUEVO</div><h2>Tu próximo proyecto<br><em>empieza acá.</em></h2><p>Completá el formulario y prepará tu consulta. Te responderemos por el canal de contacto configurado.</p></div>
+      <form id="orderForm">
+        <label for="clientName">Tu nombre</label><input id="clientName" name="name" placeholder="Cómo te llamás" required>
+        <label for="serviceSelect">Servicio</label><select id="serviceSelect" name="service" required><option value="">Seleccioná un servicio</option><option>Bots personalizados</option><option>Sistema de tickets</option><option>Páginas web</option><option>Logos e identidad</option><option>Banners y gráficos</option><option>Diseño a medida</option></select>
+        <label for="details">Contanos tu idea</label><textarea id="details" name="details" rows="3" placeholder="¿Qué necesitás? Agregá los detalles que consideres importantes."></textarea>
+        <button class="button primary submit" type="submit">Preparar pedido <span>→</span></button>
+        <p class="form-note" id="formNote">Se abrirá tu aplicación de correo con el pedido preparado.</p>
+      </form>
+    </div></section>
+  </main>
+  <footer><a class="footer-brand" href="#inicio">ASTERYN <i>|</i> STUDIO</a><span>CREAMOS. DISEÑAMOS. INNOVAMOS.</span><div class="footer-contact"><a href="mailto:asterynstore@gmail.com" class="email-link">asterynstore@gmail.com</a><button type="button" class="discord-copy" data-copy-discord>Discord: soyaxton. · Copiar</button></div><small>© <span id="year"></span> ASTERYN | STUDIO. Todos los derechos reservados.</small></footer>
+  <script src="app.js"></script>
+</body></html>
